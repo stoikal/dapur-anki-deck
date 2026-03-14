@@ -1,0 +1,1382 @@
+{
+    "__type__": "Deck",
+    "children": [
+        {
+            "__type__": "Deck",
+            "children": [],
+            "crowdanki_uuid": "a8a52438-1f6b-11f1-81cf-a78898210146",
+            "deck_config_uuid": "a8a52870-1f6b-11f1-81cf-a78898210146",
+            "desc": "",
+            "desiredRetention": null,
+            "dyn": 0,
+            "extendNew": 20,
+            "extendRev": 0,
+            "media_files": [
+                "adas_1.jpg",
+                "adas_2.webp",
+                "adas_3.jpg",
+                "andaliman_1.jpg",
+                "andaliman_2.jpg",
+                "andaliman_3.jpg",
+                "angkak_1.webp",
+                "angkak_2.jpg",
+                "angkak_3.jpg",
+                "asam_jawa_1.jpg",
+                "asam_jawa_2.jpg",
+                "asam_jawa_3.jpg",
+                "asam_kandis_1.jpg",
+                "asam_kandis_2.jpg",
+                "asam_kandis_3.jpg",
+                "batang_serai_1.jpg",
+                "batang_serai_2.jpeg",
+                "batang_serai_3.jpeg",
+                "bawang_bombay_1.jpg",
+                "bawang_bombay_2.jpeg",
+                "bawang_bombay_3.jpg",
+                "bawang_merah_1.jpg",
+                "bawang_merah_2.jpg",
+                "bawang_merah_3.jpg",
+                "bawang_putih_1.jpg",
+                "bawang_putih_2.jpeg",
+                "bawang_putih_3.jpg",
+                "belimbing_wuluh.jpeg",
+                "belimbing_wuluh_2.jpg",
+                "belimbing_wuluh_3.jpg",
+                "bunga_lawang_1.jpeg",
+                "bunga_lawang_2.jpg",
+                "bunga_lawang_3.webp",
+                "cabai_hijau_1.jpeg",
+                "cabai_hijau_2.jpg",
+                "cabai_hijau_3.webp",
+                "cabai_merah_1.jpg",
+                "cabai_merah_2.jpeg",
+                "cabai_merah_3.jpg",
+                "cabai_rawit_1.jpeg",
+                "cabai_rawit_2.webp",
+                "cabai_rawit_3.jpeg",
+                "cengkeh_1.jpg",
+                "cengkeh_2.jpeg",
+                "cengkeh_3.jpg",
+                "daun_bawang_1.gif",
+                "daun_bawang_2.webp",
+                "daun_bawang_3.png",
+                "daun_jeruk_1.jpg",
+                "daun_jeruk_2.png",
+                "daun_jeruk_3.webp",
+                "daun_kari_1.jpeg",
+                "daun_kari_2.jpeg.jpg",
+                "daun_kari_3.jpg",
+                "daun_kunyit_1.webp",
+                "daun_kunyit_2.webp",
+                "daun_kunyit_3.jpeg",
+                "daun_pandan_1.jpg",
+                "daun_pandan_2.jpg",
+                "daun_pandan_3.webp",
+                "daun_salam_1.jpg",
+                "daun_salam_2.jpeg",
+                "daun_salam_3.jpg",
+                "jahe_1.jpg",
+                "jahe_2.jpeg",
+                "jahe_3.webp",
+                "jeruk_nipis_1.jpg",
+                "jeruk_nipis_2.jpeg",
+                "jeruk_nipis_3.webp",
+                "jeruk_purut_1.jpg",
+                "jeruk_purut_2.jpg",
+                "jeruk_purut_3.jpg",
+                "jintan_1.jpeg",
+                "jintan_2.jpg",
+                "jintan_3.jpg",
+                "kapulaga_1.jpg",
+                "kapulaga_2.jpg",
+                "kapulaga_3.jpg",
+                "kayu-manis_1.jpg",
+                "kayu-manis_2.jpg",
+                "kayu-manis_3.jpg",
+                "kemiri_1.jpg",
+                "kemiri_2.jpg",
+                "kemiri_3.webp",
+                "kemukus_1.jpg",
+                "kemukus_2.jpeg",
+                "kemukus_3.webp",
+                "kepayang_1.jpg",
+                "kepayang_2.jpg",
+                "kepayang_3.webp",
+                "ketumbar_1.jpg",
+                "ketumbar_2.jpg",
+                "ketumbar_3.webp",
+                "kunyit_1.jpg",
+                "kunyit_2.jpg",
+                "kunyit_3.jpg",
+                "lengkuas_1.jpg",
+                "lengkuas_2.jpg",
+                "lengkuas_3.jpeg",
+                "merica_1.jpg",
+                "merica_2.webp",
+                "merica_3.jpg",
+                "pala_1.jpg",
+                "pala_2.jpg",
+                "pala_3.jpg",
+                "saffron_1.jpg",
+                "saffron_2.jpg",
+                "saffron_3.jpg",
+                "vanili_1.jpg",
+                "vanili_2.webp",
+                "vanili_3.jpg",
+                "wijen_1.jpg",
+                "wijen_2.jpg",
+                "wijen_3.jpg"
+            ],
+            "name": "Bumbu Dapur",
+            "newLimit": null,
+            "newLimitToday": null,
+            "notes": [
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Asam Kandis",
+                        "<img src=\"asam_kandis_1.jpg\">",
+                        "<img src=\"asam_kandis_2.jpg\">",
+                        "<img src=\"asam_kandis_3.jpg\">",
+                        ""
+                    ],
+                    "guid": "iBzc08D&AC",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Daun Kari",
+                        "<img src=\"daun_kari_1.jpeg\">",
+                        "<img src=\"daun_kari_2.jpeg.jpg\">",
+                        "<img src=\"daun_kari_3.jpg\">",
+                        ""
+                    ],
+                    "guid": "N9Q*jr(3H1",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Daun Kunyit",
+                        "<img src=\"daun_kunyit_1.webp\">",
+                        "<img src=\"daun_kunyit_2.webp\">",
+                        "<img src=\"daun_kunyit_3.jpeg\">",
+                        ""
+                    ],
+                    "guid": "LeyX}a4Cr*",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Saffron",
+                        "<img src=\"saffron_1.jpg\">",
+                        "<img src=\"saffron_2.jpg\">",
+                        "<img src=\"saffron_3.jpg\">",
+                        ""
+                    ],
+                    "guid": "LbJ^$SCMEH",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Kepayang / Keluak",
+                        "<img src=\"kepayang_1.jpg\">",
+                        "<img src=\"kepayang_2.jpg\">",
+                        "<img src=\"kepayang_3.webp\">",
+                        ""
+                    ],
+                    "guid": "xEjp[*nEjf",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Andaliman",
+                        "<img src=\"andaliman_1.jpg\">",
+                        "<img src=\"andaliman_2.jpg\">",
+                        "<img src=\"andaliman_3.jpg\">",
+                        ""
+                    ],
+                    "guid": "NxP#UZ.VF]",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Vanili",
+                        "<img src=\"vanili_1.jpg\">",
+                        "<img src=\"vanili_2.webp\">",
+                        "<img src=\"vanili_3.jpg\">",
+                        ""
+                    ],
+                    "guid": "qsr.AZM_om",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Asam Jawa",
+                        "<img src=\"asam_jawa_1.jpg\">",
+                        "<img src=\"asam_jawa_2.jpg\">",
+                        "<img src=\"asam_jawa_3.jpg\">",
+                        ""
+                    ],
+                    "guid": "B`WPBUPNyd",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Kemiri",
+                        "<img src=\"kemiri_1.jpg\">",
+                        "<img src=\"kemiri_2.jpg\">",
+                        "<img src=\"kemiri_3.webp\">",
+                        ""
+                    ],
+                    "guid": "tguntDf%ec",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Pala",
+                        "<img src=\"pala_1.jpg\">",
+                        "<img src=\"pala_2.jpg\">",
+                        "<img src=\"pala_3.jpg\">",
+                        ""
+                    ],
+                    "guid": "wLDB,0CEt0",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Kapulaga",
+                        "<img src=\"kapulaga_1.jpg\">",
+                        "<img src=\"kapulaga_2.jpg\">",
+                        "<img src=\"kapulaga_3.jpg\">",
+                        ""
+                    ],
+                    "guid": "OkwuNtZa[`",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Wijen",
+                        "<img src=\"wijen_1.jpg\">",
+                        "<img src=\"wijen_2.jpg\">",
+                        "<img src=\"wijen_3.jpg\">",
+                        ""
+                    ],
+                    "guid": "j${hvW5p@y",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Adas",
+                        "<img src=\"adas_1.jpg\">",
+                        "<img src=\"adas_2.webp\">",
+                        "<img src=\"adas_3.jpg\">",
+                        ""
+                    ],
+                    "guid": "JkQFqs&B6A",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Jintan",
+                        "<img src=\"jintan_1.jpeg\">",
+                        "<img src=\"jintan_2.jpg\">",
+                        "<img src=\"jintan_3.jpg\">",
+                        ""
+                    ],
+                    "guid": "cT@eTYs[6j",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Bunga Lawang / Pekak",
+                        "<img src=\"bunga_lawang_1.jpeg\">",
+                        "<img src=\"bunga_lawang_2.jpg\">",
+                        "<img src=\"bunga_lawang_3.webp\">",
+                        ""
+                    ],
+                    "guid": "N_g|>Sz*fp",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Cengkih",
+                        "<img src=\"cengkeh_1.jpg\">",
+                        "<img src=\"cengkeh_2.jpeg\">",
+                        "<img src=\"cengkeh_3.jpg\">",
+                        ""
+                    ],
+                    "guid": "I_oHn|_FQt",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Batang Serai",
+                        "<img src=\"batang_serai_1.jpg\">",
+                        "<img src=\"batang_serai_2.jpeg\">",
+                        "<img src=\"batang_serai_3.jpeg\">",
+                        ""
+                    ],
+                    "guid": "wTSAOrLXvv",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Daun Salam",
+                        "<img src=\"daun_salam_1.jpg\">",
+                        "<img src=\"daun_salam_2.jpeg\">",
+                        "<img src=\"daun_salam_3.jpg\">",
+                        ""
+                    ],
+                    "guid": "APe#H0LpaM",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Daun Jeruk",
+                        "<img src=\"daun_jeruk_1.jpg\">",
+                        "<img src=\"daun_jeruk_2.png\">",
+                        "<img src=\"daun_jeruk_3.webp\">",
+                        ""
+                    ],
+                    "guid": "e9y(b(TkD<",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Jeruk Purut",
+                        "<img src=\"jeruk_purut_1.jpg\">",
+                        "<img src=\"jeruk_purut_2.jpg\">",
+                        "<img src=\"jeruk_purut_3.jpg\">",
+                        ""
+                    ],
+                    "guid": "e%v<aj8tt(",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Jeruk Nipis",
+                        "<img src=\"jeruk_nipis_1.jpg\">",
+                        "<img src=\"jeruk_nipis_2.jpeg\">",
+                        "<img src=\"jeruk_nipis_3.webp\">",
+                        ""
+                    ],
+                    "guid": "DgCft0-%f&",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Lengkuas",
+                        "<img src=\"lengkuas_1.jpg\">",
+                        "<img src=\"lengkuas_2.jpg\">",
+                        "<img src=\"lengkuas_3.jpeg\">",
+                        ""
+                    ],
+                    "guid": "P7,ntv,v:.",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Kunyit",
+                        "<img src=\"kunyit_1.jpg\">",
+                        "<img src=\"kunyit_2.jpg\">",
+                        "<img src=\"kunyit_3.jpg\">",
+                        ""
+                    ],
+                    "guid": "rm@A@F|w<9",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Jahe",
+                        "<img src=\"jahe_1.jpg\">",
+                        "<img src=\"jahe_2.jpeg\">",
+                        "<img src=\"jahe_3.webp\">",
+                        ""
+                    ],
+                    "guid": "rXFIwcD(J4",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Ketumbar",
+                        "<img src=\"ketumbar_1.jpg\">",
+                        "<img src=\"ketumbar_2.jpg\">",
+                        "<img src=\"ketumbar_3.webp\">",
+                        ""
+                    ],
+                    "guid": "OP`3BeQ[p;",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Lada / Merica",
+                        "<img src=\"merica_1.jpg\">",
+                        "<img src=\"merica_2.webp\">",
+                        "<img src=\"merica_3.jpg\">",
+                        ""
+                    ],
+                    "guid": "x=Drueg-nc",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Bawang Bombay",
+                        "<img src=\"bawang_bombay_1.jpg\">",
+                        "<img src=\"bawang_bombay_2.jpeg\">",
+                        "<img src=\"bawang_bombay_3.jpg\">",
+                        ""
+                    ],
+                    "guid": "Qfi9q7so:J",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Bawang Merah",
+                        "<img src=\"bawang_merah_1.jpg\">",
+                        "<img src=\"bawang_merah_2.jpg\">",
+                        "<img src=\"bawang_merah_3.jpg\">",
+                        ""
+                    ],
+                    "guid": "jk=i=I@Dao",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Bawang Putih",
+                        "<img src=\"bawang_putih_1.jpg\">",
+                        "<img src=\"bawang_putih_2.jpeg\">",
+                        "<img src=\"bawang_putih_3.jpg\">",
+                        ""
+                    ],
+                    "guid": "A>OZZ&Z*hK",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Cabai Rawit",
+                        "<img src=\"cabai_rawit_1.jpeg\">",
+                        "<img src=\"cabai_rawit_2.webp\">",
+                        "<img src=\"cabai_rawit_3.jpeg\">",
+                        ""
+                    ],
+                    "guid": "g}|WJt_1z?",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Cabai Merah",
+                        "<img src=\"cabai_merah_1.jpg\">",
+                        "<img src=\"cabai_merah_2.jpeg\">",
+                        "<img src=\"cabai_merah_3.jpg\">",
+                        ""
+                    ],
+                    "guid": "w@hP/(JS=0",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Cabai Hijau",
+                        "<img src=\"cabai_hijau_1.jpeg\">",
+                        "<img src=\"cabai_hijau_2.jpg\">",
+                        "<img src=\"cabai_hijau_3.webp\">",
+                        ""
+                    ],
+                    "guid": "bHDxJB%%d<",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Angkak",
+                        "<img src=\"angkak_1.webp\">",
+                        "<img src=\"angkak_2.jpg\">",
+                        "<img src=\"angkak_3.jpg\">",
+                        ""
+                    ],
+                    "guid": "AjzQ8$RSMu",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Belimbing Wuluh",
+                        "<img src=\"belimbing_wuluh.jpeg\">",
+                        "<img src=\"belimbing_wuluh_2.jpg\">",
+                        "<img src=\"belimbing_wuluh_3.jpg\">",
+                        ""
+                    ],
+                    "guid": "Hwi^&l:VB+",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Daun Pandan",
+                        "<img src=\"daun_pandan_1.jpg\">",
+                        "<img src=\"daun_pandan_2.jpg\">",
+                        "<img src=\"daun_pandan_3.webp\">",
+                        ""
+                    ],
+                    "guid": "x9PM{0Lt_.",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Daun Bawang",
+                        "<img src=\"daun_bawang_1.gif\">",
+                        "<img src=\"daun_bawang_2.webp\">",
+                        "<img src=\"daun_bawang_3.png\">",
+                        ""
+                    ],
+                    "guid": "epe:FPmLt+",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Kemukus",
+                        "<img src=\"kemukus_1.jpg\">",
+                        "<img src=\"kemukus_2.jpeg\">",
+                        "<img src=\"kemukus_3.webp\">",
+                        ""
+                    ],
+                    "guid": "H^_7{Jn8f]",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Kayu Manis",
+                        "<img src=\"kayu-manis_1.jpg\">",
+                        "<img src=\"kayu-manis_2.jpg\">",
+                        "<img src=\"kayu-manis_3.jpg\">",
+                        ""
+                    ],
+                    "guid": "><0biB&.>",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                }
+            ],
+            "reviewLimit": null,
+            "reviewLimitToday": null
+        },
+        {
+            "__type__": "Deck",
+            "children": [],
+            "crowdanki_uuid": "a8a69322-1f6b-11f1-81cf-a78898210146",
+            "deck_config_uuid": "a8a696ce-1f6b-11f1-81cf-a78898210146",
+            "desc": "",
+            "desiredRetention": null,
+            "dyn": 0,
+            "extendNew": 20,
+            "extendRev": 0,
+            "media_files": [
+                "asparagus_1.png",
+                "asparagus_2.jpg",
+                "bayam_1.jpeg",
+                "bayam_2.jpeg",
+                "bit_1.webp",
+                "bit_2.webp",
+                "bligu_1.jpg",
+                "bligu_2.jpg",
+                "brokoli_1.jpeg",
+                "brokoli_2.jpg",
+                "caisim_1.png",
+                "caisim_2.webp",
+                "genjer_1.webp",
+                "genjer_2.png",
+                "jengkol_1.jpg",
+                "jengkol_2.jpeg",
+                "kacang_panjang_1.webp",
+                "kacang_panjang_2.jpg",
+                "kailan_1.jpeg",
+                "kailan_2.webp",
+                "kangkung_1.jpg",
+                "kangkung_2.jpg",
+                "kecipir_1.jpeg",
+                "kecipir_2.jpg",
+                "kentang_1.jpg",
+                "kentang_2.webp",
+                "kol_merah_1.jpeg",
+                "kol_merah_2.jpg",
+                "kubis_1.jpeg",
+                "kubis_2.jpg",
+                "pakcoi_1.jpg",
+                "pakcoi_2.jpg",
+                "selada_1.jpeg",
+                "selada_2.webp",
+                "seledri_1.jpeg",
+                "seledri_2.jpg",
+                "wortel_1.jpeg",
+                "wortel_2.jpeg"
+            ],
+            "name": "Sayuran",
+            "newLimit": null,
+            "newLimitToday": null,
+            "notes": [
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Beligo / Kundur",
+                        "<img src=\"bligu_1.jpg\">",
+                        "<img src=\"bligu_2.jpg\">",
+                        "",
+                        ""
+                    ],
+                    "guid": "EdSQ&Lg>`^",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Kecipir",
+                        "<img src=\"kecipir_1.jpeg\">",
+                        "<img src=\"kecipir_2.jpg\">",
+                        "",
+                        ""
+                    ],
+                    "guid": "o^+N^u%F7w",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Kentang",
+                        "<img src=\"kentang_1.jpg\">",
+                        "<img src=\"kentang_2.webp\">",
+                        "",
+                        ""
+                    ],
+                    "guid": "M77mtCR/z0",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Kubis",
+                        "<img src=\"kubis_1.jpeg\">",
+                        "<img src=\"kubis_2.jpg\">",
+                        "",
+                        ""
+                    ],
+                    "guid": "IW2rU4=*3W",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Brokoli",
+                        "<img src=\"brokoli_1.jpeg\">",
+                        "<img src=\"brokoli_2.jpg\">",
+                        "",
+                        ""
+                    ],
+                    "guid": "Cnv{Nagg&[",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Kol Merah",
+                        "<img src=\"kol_merah_1.jpeg\">",
+                        "<img src=\"kol_merah_2.jpg\">",
+                        "",
+                        ""
+                    ],
+                    "guid": "l+Ao<Y^sMC",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Sawi Hijau / Caisim",
+                        "<img src=\"caisim_1.png\">",
+                        "<img src=\"caisim_2.webp\">",
+                        "",
+                        ""
+                    ],
+                    "guid": "jZi||(tU=/",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Seledri",
+                        "<img src=\"seledri_1.jpeg\">",
+                        "<img src=\"seledri_2.jpg\">",
+                        "",
+                        ""
+                    ],
+                    "guid": "z/O8489;t~",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Selada",
+                        "<img src=\"selada_1.jpeg\">",
+                        "<img src=\"selada_2.webp\">",
+                        "",
+                        ""
+                    ],
+                    "guid": "lKrra*YDZG",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Bayam",
+                        "<img src=\"bayam_1.jpeg\">",
+                        "<img src=\"bayam_2.jpeg\">",
+                        "",
+                        ""
+                    ],
+                    "guid": "hUp@>W-)2%",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Kangkung",
+                        "<img src=\"kangkung_1.jpg\">",
+                        "<img src=\"kangkung_2.jpg\">",
+                        "",
+                        ""
+                    ],
+                    "guid": "sZ(izUQ4R1",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Wortel",
+                        "<img src=\"wortel_1.jpeg\">",
+                        "<img src=\"wortel_2.jpeg\">",
+                        "",
+                        ""
+                    ],
+                    "guid": "jK>mP<pQDs",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Kailan",
+                        "<img src=\"kailan_1.jpeg\">",
+                        "<img src=\"kailan_2.webp\">",
+                        "",
+                        ""
+                    ],
+                    "guid": "gGq4`2YQ;w",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Kacang Panjang",
+                        "<img src=\"kacang_panjang_1.webp\">",
+                        "<img src=\"kacang_panjang_2.jpg\">",
+                        "",
+                        ""
+                    ],
+                    "guid": "D)xrJ$<X&`",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Jengkol",
+                        "<img src=\"jengkol_1.jpg\">",
+                        "<img src=\"jengkol_2.jpeg\">",
+                        "",
+                        ""
+                    ],
+                    "guid": "uo:Ruu/soZ",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Genjer",
+                        "<img src=\"genjer_1.webp\">",
+                        "<img src=\"genjer_2.png\">",
+                        "",
+                        ""
+                    ],
+                    "guid": "pOhN(FmOhR",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Bit",
+                        "<img src=\"bit_1.webp\">",
+                        "<img src=\"bit_2.webp\">",
+                        "",
+                        ""
+                    ],
+                    "guid": "ge<O$LoSs_",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Asparagus",
+                        "<img src=\"asparagus_1.png\">",
+                        "<img src=\"asparagus_2.jpg\">",
+                        "",
+                        ""
+                    ],
+                    "guid": "JB&xu5CY~}",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                },
+                {
+                    "__type__": "Note",
+                    "fields": [
+                        "Pakcoi",
+                        "<img src=\"pakcoi_1.jpg\">",
+                        "<img src=\"pakcoi_2.jpg\">",
+                        "",
+                        ""
+                    ],
+                    "guid": "g`o~afvCFO",
+                    "note_model_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+                    "tags": []
+                }
+            ],
+            "reviewLimit": null,
+            "reviewLimitToday": null
+        }
+    ],
+    "crowdanki_uuid": "a8a402ba-1f6b-11f1-81cf-a78898210146",
+    "deck_config_uuid": "b5ac3510-1a8c-11f1-b08a-099f8ddf8e57",
+    "deck_configurations": [
+        {
+            "__type__": "DeckConfig",
+            "answerAction": 0,
+            "autoplay": true,
+            "buryInterdayLearning": false,
+            "crowdanki_uuid": "b5ac3510-1a8c-11f1-b08a-099f8ddf8e57",
+            "desiredRetention": 0.9,
+            "dyn": false,
+            "easyDaysPercentages": [
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0
+            ],
+            "fsrsParams5": [],
+            "fsrsParams6": [],
+            "fsrsWeights": [],
+            "ignoreRevlogsBeforeDate": "1970-01-01",
+            "interdayLearningMix": 0,
+            "lapse": {
+                "delays": [
+                    10.0
+                ],
+                "leechAction": 1,
+                "leechFails": 8,
+                "minInt": 1,
+                "mult": 0.0
+            },
+            "maxTaken": 60,
+            "name": "Default",
+            "new": {
+                "bury": false,
+                "delays": [
+                    1.0,
+                    10.0
+                ],
+                "initialFactor": 2500,
+                "ints": [
+                    1,
+                    4,
+                    0
+                ],
+                "order": 1,
+                "perDay": 20
+            },
+            "newGatherPriority": 5,
+            "newMix": 0,
+            "newPerDayMinimum": 0,
+            "newSortOrder": 0,
+            "questionAction": 0,
+            "replayq": true,
+            "rev": {
+                "bury": false,
+                "ease4": 1.3,
+                "hardFactor": 1.2,
+                "ivlFct": 1.0,
+                "maxIvl": 36500,
+                "perDay": 200
+            },
+            "reviewOrder": 0,
+            "secondsToShowAnswer": 0.0,
+            "secondsToShowQuestion": 0.0,
+            "sm2Retention": 0.9,
+            "stopTimerOnAnswer": false,
+            "timer": 0,
+            "waitForAudio": true,
+            "weightSearch": ""
+        },
+        {
+            "__type__": "DeckConfig",
+            "answerAction": 0,
+            "autoplay": true,
+            "buryInterdayLearning": false,
+            "crowdanki_uuid": "a8a52870-1f6b-11f1-81cf-a78898210146",
+            "desiredRetention": 0.9,
+            "dyn": false,
+            "easyDaysPercentages": [
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0
+            ],
+            "fsrsParams5": [],
+            "fsrsParams6": [
+                0.212,
+                1.2931,
+                2.3065,
+                8.2956,
+                6.4133,
+                0.8334,
+                3.0194,
+                0.001,
+                1.8722,
+                0.1666,
+                0.796,
+                1.4835,
+                0.0614,
+                0.2629,
+                1.6483,
+                0.6014,
+                1.8729,
+                0.5425,
+                0.0912,
+                0.0658,
+                0.1542
+            ],
+            "fsrsWeights": [],
+            "ignoreRevlogsBeforeDate": "1970-01-01",
+            "interdayLearningMix": 0,
+            "lapse": {
+                "delays": [
+                    10.0
+                ],
+                "leechAction": 1,
+                "leechFails": 8,
+                "minInt": 1,
+                "mult": 0.0
+            },
+            "maxTaken": 60,
+            "name": "10",
+            "new": {
+                "bury": false,
+                "delays": [
+                    1.0,
+                    10.0
+                ],
+                "initialFactor": 2500,
+                "ints": [
+                    1,
+                    4,
+                    0
+                ],
+                "order": 1,
+                "perDay": 10
+            },
+            "newGatherPriority": 0,
+            "newMix": 0,
+            "newPerDayMinimum": 0,
+            "newSortOrder": 0,
+            "questionAction": 0,
+            "replayq": true,
+            "rev": {
+                "bury": false,
+                "ease4": 1.3,
+                "hardFactor": 1.2,
+                "ivlFct": 1.0,
+                "maxIvl": 36500,
+                "perDay": 200
+            },
+            "reviewOrder": 0,
+            "secondsToShowAnswer": 0.0,
+            "secondsToShowQuestion": 0.0,
+            "sm2Retention": 0.9,
+            "stopTimerOnAnswer": false,
+            "timer": 0,
+            "waitForAudio": true,
+            "weightSearch": ""
+        },
+        {
+            "__type__": "DeckConfig",
+            "answerAction": 0,
+            "autoplay": true,
+            "buryInterdayLearning": false,
+            "crowdanki_uuid": "a8a696ce-1f6b-11f1-81cf-a78898210146",
+            "desiredRetention": 0.9,
+            "dyn": false,
+            "easyDaysPercentages": [
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0
+            ],
+            "fsrsParams5": [],
+            "fsrsParams6": [
+                0.212,
+                1.2931,
+                2.3065,
+                8.2956,
+                6.4133,
+                0.8334,
+                3.0194,
+                0.001,
+                1.8722,
+                0.1666,
+                0.796,
+                1.4835,
+                0.0614,
+                0.2629,
+                1.6483,
+                0.6014,
+                1.8729,
+                0.5425,
+                0.0912,
+                0.0658,
+                0.1542
+            ],
+            "fsrsWeights": [],
+            "ignoreRevlogsBeforeDate": "1970-01-01",
+            "interdayLearningMix": 0,
+            "lapse": {
+                "delays": [
+                    10.0
+                ],
+                "leechAction": 1,
+                "leechFails": 8,
+                "minInt": 1,
+                "mult": 0.0
+            },
+            "maxTaken": 60,
+            "name": "10",
+            "new": {
+                "bury": false,
+                "delays": [
+                    1.0,
+                    10.0
+                ],
+                "initialFactor": 2500,
+                "ints": [
+                    1,
+                    4,
+                    0
+                ],
+                "order": 1,
+                "perDay": 10
+            },
+            "newGatherPriority": 0,
+            "newMix": 0,
+            "newPerDayMinimum": 0,
+            "newSortOrder": 0,
+            "questionAction": 0,
+            "replayq": true,
+            "rev": {
+                "bury": false,
+                "ease4": 1.3,
+                "hardFactor": 1.2,
+                "ivlFct": 1.0,
+                "maxIvl": 36500,
+                "perDay": 200
+            },
+            "reviewOrder": 0,
+            "secondsToShowAnswer": 0.0,
+            "secondsToShowQuestion": 0.0,
+            "sm2Retention": 0.9,
+            "stopTimerOnAnswer": false,
+            "timer": 0,
+            "waitForAudio": true,
+            "weightSearch": ""
+        }
+    ],
+    "desc": "",
+    "desiredRetention": null,
+    "dyn": 0,
+    "extendNew": 4,
+    "extendRev": 0,
+    "media_files": [],
+    "name": "Dapur",
+    "newLimit": null,
+    "newLimitToday": null,
+    "note_models": [
+        {
+            "__type__": "NoteModel",
+            "crowdanki_uuid": "a8a63760-1f6b-11f1-81cf-a78898210146",
+            "css": ".card {\n    font-family: arial;\n    font-size: 20px;\n    line-height: 1.5;\n    text-align: center;\n    color: black;\n    background-color: white;\n}\n",
+            "flds": [
+                {
+                    "collapsed": false,
+                    "description": "",
+                    "excludeFromSearch": false,
+                    "font": "Liberation Sans",
+                    "id": 3754577485613374065,
+                    "name": "text",
+                    "ord": 0,
+                    "plainText": false,
+                    "preventDeletion": false,
+                    "rtl": false,
+                    "size": 20,
+                    "sticky": false,
+                    "tag": null
+                },
+                {
+                    "collapsed": false,
+                    "description": "",
+                    "excludeFromSearch": false,
+                    "font": "Arial",
+                    "id": -5404140530063389115,
+                    "name": "image_1",
+                    "ord": 1,
+                    "plainText": false,
+                    "preventDeletion": false,
+                    "rtl": false,
+                    "size": 20,
+                    "sticky": false,
+                    "tag": null
+                },
+                {
+                    "collapsed": false,
+                    "description": "",
+                    "excludeFromSearch": false,
+                    "font": "Arial",
+                    "id": 1815987469126490258,
+                    "name": "image_2",
+                    "ord": 2,
+                    "plainText": false,
+                    "preventDeletion": false,
+                    "rtl": false,
+                    "size": 20,
+                    "sticky": false,
+                    "tag": null
+                },
+                {
+                    "collapsed": false,
+                    "description": "",
+                    "excludeFromSearch": false,
+                    "font": "Arial",
+                    "id": 395340103547536932,
+                    "name": "image_3",
+                    "ord": 3,
+                    "plainText": false,
+                    "preventDeletion": false,
+                    "rtl": false,
+                    "size": 20,
+                    "sticky": false,
+                    "tag": null
+                },
+                {
+                    "collapsed": false,
+                    "description": "",
+                    "excludeFromSearch": false,
+                    "font": "Arial",
+                    "id": 3519982040425832697,
+                    "name": "image_4",
+                    "ord": 4,
+                    "plainText": false,
+                    "preventDeletion": false,
+                    "rtl": false,
+                    "size": 20,
+                    "sticky": false,
+                    "tag": null
+                }
+            ],
+            "latexPost": "\\end{document}",
+            "latexPre": "\\documentclass[12pt]{article}\n\\special{papersize=3in,5in}\n\\usepackage[utf8]{inputenc}\n\\usepackage{amssymb,amsmath}\n\\pagestyle{empty}\n\\setlength{\\parindent}{0in}\n\\begin{document}\n",
+            "latexsvg": false,
+            "name": "Multiple Images",
+            "originalStockKind": 1,
+            "req": [
+                [
+                    0,
+                    "any",
+                    [
+                        1
+                    ]
+                ],
+                [
+                    1,
+                    "any",
+                    [
+                        2
+                    ]
+                ],
+                [
+                    2,
+                    "any",
+                    [
+                        3
+                    ]
+                ],
+                [
+                    3,
+                    "any",
+                    [
+                        4
+                    ]
+                ]
+            ],
+            "sortf": 0,
+            "tmpls": [
+                {
+                    "afmt": "{{FrontSide}}\n\n<hr id=answer>\n\n{{text}}",
+                    "bafmt": "",
+                    "bfont": "",
+                    "bqfmt": "{{text}}",
+                    "bsize": 0,
+                    "did": null,
+                    "id": -7904118898162721711,
+                    "name": "Card 1",
+                    "ord": 0,
+                    "qfmt": "{{#image_1}}\n{{image_1}}\n{{/image_1}}"
+                },
+                {
+                    "afmt": "{{FrontSide}}\n\n<hr id=answer>\n\n{{text}}",
+                    "bafmt": "",
+                    "bfont": "",
+                    "bqfmt": "",
+                    "bsize": 0,
+                    "did": null,
+                    "id": 1295172336329892427,
+                    "name": "Card 2",
+                    "ord": 1,
+                    "qfmt": "{{#image_2}}\n{{image_2}}\n{{/image_2}}"
+                },
+                {
+                    "afmt": "{{FrontSide}}\n\n<hr id=answer>\n\n{{text}}",
+                    "bafmt": "",
+                    "bfont": "",
+                    "bqfmt": "",
+                    "bsize": 0,
+                    "did": null,
+                    "id": 1238247681732884101,
+                    "name": "Card 3",
+                    "ord": 2,
+                    "qfmt": "{{#image_3}}\n{{image_3}}\n{{/image_3}}"
+                },
+                {
+                    "afmt": "{{FrontSide}}\n\n<hr id=answer>\n\n{{text}}",
+                    "bafmt": "",
+                    "bfont": "",
+                    "bqfmt": "",
+                    "bsize": 0,
+                    "did": null,
+                    "id": 8154004752996488672,
+                    "name": "Card 4",
+                    "ord": 3,
+                    "qfmt": "{{#image_4}}\n{{image_4}}\n{{/image_4}}"
+                }
+            ],
+            "type": 0
+        }
+    ],
+    "notes": [],
+    "reviewLimit": null,
+    "reviewLimitToday": null
+}
